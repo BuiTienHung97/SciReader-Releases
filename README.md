@@ -11,7 +11,7 @@ Go to the [**Releases**](../../releases) page to download the latest installer f
 | Platform | File | Notes |
 | --- | --- | --- |
 | **macOS (Apple Silicon M1/M2/M3/M4)** | `SciReader_1.2.0_arm64.dmg` | Native `arm64` build |
-| **Windows (64-bit)** | *Coming soon* | Windows 10 / 11 |
+| **Windows (64-bit)** | `SciReader_1.2.0_win64.zip` | Windows 10 / 11 (Extract & run `SciReader.exe`) |
 | **Linux (x86_64)** | *Coming soon* | Ubuntu / Debian |
 
 ---
