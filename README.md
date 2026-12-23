@@ -10,8 +10,8 @@ Go to the [**Releases**](../../releases) page to download the latest installer f
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| **macOS (Apple Silicon M1/M2/M3/M4)** | `SciReader_1.2.3_arm64.dmg` | Native `arm64` build |
-| **Windows (64-bit)** | `SciReader_1.2.3_win64.zip` | Windows 10 / 11 (Extract & run `SciReader.exe`) |
+| **macOS (Apple Silicon M1/M2/M3/M4)** | `SciReader_1.2.4_arm64.dmg` | Native `arm64` build |
+| **Windows (64-bit)** | `SciReader_1.2.4_win64.zip` | Windows 10 / 11 (Extract & run `SciReader.exe`) |
 | **Linux (x86_64)** | *Coming soon* | Ubuntu / Debian |
 
 ---
@@ -19,7 +19,7 @@ Go to the [**Releases**](../../releases) page to download the latest installer f
 ## Installation Instructions
 
 ### macOS (Apple Silicon)
-1. Download `SciReader_1.2.3_arm64.dmg` from **Releases** and open it.
+1. Download `SciReader_1.2.4_arm64.dmg` from **Releases** and open it.
 2. Drag **`SciReader.app`** into **`Applications`**.
 3. Because this build is not Apple-notarized, macOS Gatekeeper may block the first launch. Run this command once in **Terminal**:
    ```bash
